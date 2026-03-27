@@ -1,0 +1,4 @@
+.DS_Store
+.gitnore/
+node_modules/
+.next/
